@@ -1,9 +1,5 @@
 # Кастомная панель задач для Windows (Windhawk Mod)
 
-![Made with AI](https://shields.io)
-![Platform](https://shields.io)
-![Windhawk](https://shields.io)
-
 Продвинутый и максимально гибкий мод для **[Windhawk](https://windhawk.net)**, который полностью преображает стандартную панель задач Windows. Главная идея проекта — дать пользователю полный контроль над внешним видом и функционалом, позволяя настроить практически каждую деталь под себя через удобное встроенное меню.
 
 > 🤖 **Примечание:** Код этого мода был разработан с помощью искусственного интеллекта под моим руководством, тестированием и постоянной доработкой под реальные задачи.
@@ -44,14 +40,13 @@
 
 ## 📸 Скриншоты
 
-<img width="1919" height="1079" alt="Визуализатор и настройки" src="https://github.com" />
-<img width="1919" height="1079" alt="Мониторинг — Волны (Glass)" src="https://github.com" />
-<img width="1919" height="1079" alt="Мониторинг — Кольца (Synth)" src="https://github.com" />
-<img width="1919" height="1079" alt="Мониторинг — Полосы (Glass)" src="https://github.com" />
-<img width="1919" height="1079" alt="Визуализатор — Столбики" src="https://github.com" />
-<img width="1919" height="1079" alt="Визуализатор — Волна" src="https://github.com" />
-<img width="1919" height="1079" alt="Настройка цветов элементов" src="https://github.com" />
-<img width="1912" height="1079" alt="Настройка значков панели" src="https://github.com" />
-<img width="1919" height="1079" alt="Варианты иконок и мониторинга" src="https://github.com" />
-<img width="1919" height="1079" alt="Визуализатор 3D Сфера на рабочем столе" src="https://github.com" />
-
+<img width="1919" height="1079" alt="изображение" src="https://github.com" />
+<img width="1919" height="1079" alt="изображение" src="https://github.com" />
+<img width="1919" height="1079" alt="изображение" src="https://github.com" />
+<img width="1919" height="1079" alt="изображение" src="https://github.com" />
+<img width="1919" height="1079" alt="изображение" src="https://github.com" />
+<img width="1919" height="1079" alt="изображение" src="https://github.com" />
+<img width="1919" height="1079" alt="изображение" src="https://github.com" />
+<img width="1912" height="1079" alt="изображение" src="https://github.com" />
+<img width="1919" height="1079" alt="изображение" src="https://github.com" />
+<img width="1919" height="1079" alt="изображение" src="https://github.com" />
