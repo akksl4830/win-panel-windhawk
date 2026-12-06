@@ -7,8 +7,8 @@
 <img width="431" height="488" alt="изображение" src="https://github.com/user-attachments/assets/5c2374e5-2cf0-486d-b96c-00f0ac1d234f" />
 
 
-### 📥 [Скачать мод [(mod.cpp)](https://githubusercontent.com)](https://github.com/akksl4830/win-panel-windhawk/blob/main/mod.cpp
-)
+### 📥 [Скачать мод https://raw.githubusercontent.com/akksl4830/win-panel-windhawk/main/mod.cpp
+
 
 ## Как установить
 1. Скачайте файл `mod.cpp` из этого репозитория.
