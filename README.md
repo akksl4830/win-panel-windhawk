@@ -4,7 +4,8 @@
 
 > 🤖 **Примечание:** Код этого мода был разработан с помощью искусственного интеллекта под моим руководством, тестированием и постоянной доработкой под реальные задачи.
 
-### 📦 Скачать мод — [Mod.zip](https://github.com/user-attachments/files/35939055/Mod.zip)](https://github.com/user-attachments/files/35939055/Mod.zip)](https://github.com/user-attachments/files/35939055/Mod.zip)
+### 📦 Скачать мод — [Mod.zip](https://github.com/user-attachments/files/35939149/Mod.zip)
+
 
 В архиве вы найдёте всё необходимое для установки и кастомизации:
 * `mod.cpp` — исходный код мода для Windhawk.
